@@ -359,7 +359,7 @@ set:function(a){this.g.height=a}},width:{configurable:!0,enumerable:!0,get:funct
     })();
   </script>
   <div id="espn-click-area" style="position:absolute;left:0;top:0;width:300px;height:250px;cursor:pointer;z-index:999;"></div>
-  <script type="text/javascript">document.getElementById("espn-click-area").addEventListener("click", function () { window.open(window.clickTag, "_blank"); });</script>
+  <script type="text/javascript">(function () { var a = document.getElementById("espn-click-area"); a.style.cursor = window.clickTag ? "pointer" : "default"; a.addEventListener("click", function () { if (window.clickTag) { window.open(window.clickTag, "_blank"); } }); })();</script>
 </body>
 
 </html>
