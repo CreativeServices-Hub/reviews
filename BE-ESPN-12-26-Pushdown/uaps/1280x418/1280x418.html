@@ -68,13 +68,6 @@
       left: 0px;
       top: 0px;
     }
-    .gwd-image-2miw {
-      position: absolute;
-      width: 195px;
-      height: 76px;
-      left: 543px;
-      top: 11px;
-    }
     .gwd-image-14xk {
       position: absolute;
       width: 474px;
@@ -97,6 +90,7 @@
       height: 188px;
       left: 544px;
       top: 220px;
+      transform: translate3d(0px, 36px, 0px) scale3d(0.58, 0.58, 0.58);
     }
     .gwd-image-1tz7 {
       clip-path: inset(129px -9px -145px -8px); -webkit-clip-path: inset(129px -9px -145px -8px);
@@ -149,6 +143,58 @@
     }
     #page1.gwd-play-animation .gwd-gen-lcwdgwdanimation {
       animation: 0.5s linear 1.6s 1 normal forwards running gwd-gen-lcwdgwdanimation_gwd-keyframes, 0.5s linear 1.6s 1 normal forwards running gwd-gen-lcwdgwdanimation_gwd-mask-keyframes;
+    }
+    .gwd-image-1i2k {
+      position: absolute;
+      width: 485px;
+      height: 80px;
+      left: 398px;
+      top: 209px;
+      transform: translate3d(0px, -64px, 0px);
+    }
+    .gwd-image-1avr {
+      position: absolute;
+      width: 447px;
+      height: 41px;
+      left: 418px;
+      top: 229px;
+      transform: translate3d(0px, -14px, 0px);
+      opacity: 0;
+    }
+    .gwd-image-9r1f {
+      position: absolute;
+      width: 192px;
+      height: 74px;
+      left: 546px;
+      top: 14px;
+    }
+    @keyframes gwd-gen-ghjvgwdanimation_gwd-keyframes {
+      0% {
+        transform: translate3d(0px, -64px, 0px);
+        animation-timing-function: ease;
+      }
+      100% {
+        transform: translate3d(0px, 0px, 0px);
+        animation-timing-function: linear;
+      }
+    }
+    #page1.gwd-play-animation .gwd-gen-ghjvgwdanimation {
+      animation: 0.5s linear 2.9s 1 normal forwards running gwd-gen-ghjvgwdanimation_gwd-keyframes;
+    }
+    @keyframes gwd-gen-16brgwdanimation_gwd-keyframes {
+      0% {
+        transform: translate3d(0px, -14px, 0px);
+        opacity: 0;
+        animation-timing-function: ease;
+      }
+      100% {
+        transform: translate3d(0px, 0px, 0px);
+        opacity: 1;
+        animation-timing-function: linear;
+      }
+    }
+    #page1.gwd-play-animation .gwd-gen-16brgwdanimation {
+      animation: 0.5s linear 3.1s 1 normal forwards running gwd-gen-16brgwdanimation_gwd-keyframes;
     }
   </style>
   <script data-source="gwd_webcomponents_v1_min.js" data-version="2" data-exports-type="gwd_webcomponents_v1">/*
@@ -273,10 +319,12 @@ set:function(a){this.g.height=a}},width:{configurable:!0,enumerable:!0,get:funct
       <gwd-page id="page1" class="gwd-page-wrapper gwd-page-size gwd-lightbox" data-gwd-width="1280px" data-gwd-height="418px">
         <div class="gwd-page-content gwd-page-size">
           <gwd-image id="Group_1" source="assets/Group 1.jpg" scaling="stretch" class="gwd-image-1in4"></gwd-image>
-          <gwd-image id="Group_2" source="assets/Group 2.png" scaling="stretch" class="gwd-image-2miw"></gwd-image>
           <gwd-image id="Layer_6" source="assets/Layer 6.png" scaling="stretch" class="gwd-image-1sss"></gwd-image>
+          <gwd-image id="Rectangle_4" source="assets/Rectangle 4.png" scaling="stretch" class="gwd-image-1i2k gwd-gen-ghjvgwdanimation"></gwd-image>
+          <gwd-image id="Opening_in_Waukesha_2027" source="assets/Opening in Waukesha 2027.png" scaling="stretch" class="gwd-image-1avr gwd-gen-16brgwdanimation"></gwd-image>
           <div class="espn-mask" style="position: absolute; left: 29px; top: 100px; width: 491px; height: 117px; overflow: hidden;"><gwd-image id="YOUR_roof_" source="assets/YOUR roof_.png" scaling="stretch" class="gwd-image-14xk gwd-image-1tz7 gwd-gen-sqmdgwdanimation" style="margin-left: -29px; margin-top: -100px; clip-path: none !important; -webkit-clip-path: none !important;"></gwd-image></div>
           <div class="espn-mask" style="position: absolute; left: 529px; top: 96px; width: 721px; height: 119px; overflow: hidden;"><gwd-image id="Our_reputation_" source="assets/Our reputation_.png" scaling="stretch" class="gwd-image-187h gwd-image-bxxj gwd-gen-lcwdgwdanimation" style="margin-left: -529px; margin-top: -96px; clip-path: none !important; -webkit-clip-path: none !important;"></gwd-image></div>
+          <gwd-image id="BadgerLand_exteriorssolar_horz_blk" source="assets/BadgerLand_exteriorssolar_horz_blk.png" scaling="stretch" class="gwd-image-9r1f"></gwd-image>
         </div>
       </gwd-page>
     </gwd-pagedeck>
